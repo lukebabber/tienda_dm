@@ -1,0 +1,126 @@
+/*ESTILO PARA EL MAIN*/
+main{
+    grid-area: main;
+    background-color: var(--blanco);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    border-radius: 15px 15px 15px 15px;
+    border: 5px solid black;
+}
+
+main h1{
+    background-color: var(--oro);
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    font-family: "Roboto", sans-serif;
+    
+}
+
+/*ESTILO PARA EL FORMULARIO*/
+main form{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    
+}
+
+/*ESTILO PARA EL ELEMENTO CON ID DATOS_USUARIO*/
+#datos_usuario{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    width: 100%;
+    border: none;
+}
+
+#datos_usuario input{
+    width: 300px;
+    height: 25px;
+}
+
+/*ESTILO PARA EL ELEMENTO CON ID DATOS_DOMICILIO*/
+#datos_domicilio{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    
+    background-color: var(--oro);
+    width: 100%;
+    border: none;
+    margin-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 25px;
+}
+
+#datos_domicilio input:nth-of-type(1) {
+    width: 300px;
+}
+
+#datos_domicilio input:nth-of-type(2) {
+    width: 250px;
+}
+
+#datos_domicilio input:nth-of-type(3) {
+    width: 125px;
+}
+
+
+/*ESTILO PARA EL ELEMENTO CON ID FECHA_RESETSUBMIT*/
+#Fecha_ResetSubmit{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    
+    background-color: var(--blanco);
+    width: 100%;
+    border: none;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/*ESTILO PARA EL ELEMENTO CON ID FECHA*/
+#Fecha{
+    display: flex;
+    flex-direction: row;
+
+}
+
+#Fecha input{
+    height:25px;
+    width:120px;
+}
+
+/*ESTILO PARA EL ELEMENTO CON ID RESETSUBMIT*/
+#ResetSubmit{
+    display: flex;
+    flex-direction: row;
+    margin-right: 10px;   
+}
+
+#ResetSubmit input{
+    height:25px;
+    width:75px;
+    margin: 5px;
+}
+
+#ResetSubmit input:hover{
+    cursor: pointer;
+}
+
+#cancelar, #devolver{
+    width: 65px;
+}
+
+
+

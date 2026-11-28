@@ -1,0 +1,25 @@
+main h1{
+    background-color: var(--oro);
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    font-family: "Roboto", sans-serif;
+    
+}
+
+/*ESTILO PARA EL FORMULARIO*/
+main form{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    width: 100%;
+    
+}
+
+#crear_producto input{
+    width: 300px;
+    height: 25px;
+}
+

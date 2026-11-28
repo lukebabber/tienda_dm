@@ -1,0 +1,49 @@
+/*ESTILO PARA EL ELEMENTO CON ID TEXTOMAPA*/
+#textoMapa{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:nowrap;
+    justify-content: space-between;
+}
+
+#textoMapa p{
+    color: black;
+    font-weight: bold;
+    font-size:20px;
+    width: 50%;
+    
+}
+
+/*ESTILO PARA EL ELEMENTO CON ID IMAGENES*/
+#imagenes ul{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  
+  padding:15px 25px;
+  margin: 5px;
+}
+
+#imagenes img{
+  height: 400px;
+  width: 300px;
+}
+
+#imagenes ul li{
+  color: black;
+  font-size: 50px;
+  list-style-type: none;
+}
+
+
+#imagenes .prev:hover{
+  cursor: pointer;
+  color: var(--rojo);
+}
+
+
+#imagenes .next:hover{
+  cursor: pointer;
+  color: var(--rojo);
+}

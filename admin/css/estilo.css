@@ -1,0 +1,130 @@
+/*IMPORTAMOS UNA FUENTE*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*COLORES PRINCIPALES*/
+ :root{
+	--verde: #00954c;
+	--rojo: #d7013e;
+	--oro: #de9500;
+        --blanco:#ffffff;
+}
+
+/*ESTILO PARA TODA LA PÁGINA*/
+*{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+	text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+/*ESTILO PARA EL BODY*/
+body{
+    display: grid;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+    grid-template-columns: 100%;
+    gap: 5px;
+    background-color: var(--blanco);
+    
+}
+
+/*ESTILO PARA EL HEADER*/
+header{
+    grid-area: header;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/*ESTILO PARA LA ZONA DE NAVEGACION*/
+#nav a{
+    background-color: var(--blanco);
+    color: black;
+    border-left: 2px solid var(--verde);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#nav a:nth-of-type(1){
+    border: none;
+}
+
+/*ESTILO PARA EL MAIN*/
+main{
+    grid-area: main;
+    background-color: var(--blanco);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*ESTILO PARA EL FORMULARIO*/
+#formulario{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+    
+}
+
+#formulario input[type=text], #formulario input[type=password]{
+    height:25px;
+    border: 1px solid var(--verde);
+    border-radius: 10%;
+    margin-top: 5px;
+    
+}
+
+#formulario input[type=submit]{
+    height:25px;
+    width: 100px;
+    border: 1px solid var(--verde);
+    border-radius: 10%;
+    background-color: var(--oro);
+    margin-top: 5px;
+    
+}
+
+#formulario input[type=submit]:hover{
+    cursor: pointer;
+    
+}
+
+/*ESTILO PARA LA TABLA*/
+
+#tabla {
+    width:50%;
+    margin: 10px auto;
+    border-collapse: collapse;
+    border-spacing: 2px;
+
+}
+
+#tabla tr {
+    background-color: var(--blanco); 
+    border: 1px solid var(--verde);
+    font-weight: bold;  
+    text-align:center;
+    
+}
+
+#tabla tr td{
+    padding: 5px;
+    text-align: center;
+    border: 1px solid var(--verde);
+}
+
+/*ESTILO PARA LOS ERRORES*/
+.field-text-error {
+    color: red;
+    margin-bottom: .5em;
+}

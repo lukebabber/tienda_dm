@@ -1,0 +1,461 @@
+/*IMPORTAMOS UNA FUENTE*/
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ 
+/*COLORES PRINCIPALES*/
+ :root{
+	--verde: #00954c;
+	--rojo: #d7013e;
+	--oro: #de9500;
+    --blanco:#ffffff;
+}
+
+/*ESTILO PARA TODA LA PÁGINA*/
+*{
+	margin:0;
+	padding:0;
+	box-sizing: border-box;
+	text-align: center;
+        font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+/*ESTILO PARA EL BODY*/
+body{
+    display: grid;
+    grid-template-areas:
+        "header"
+        "breadcrumb"
+        "main"
+        "footer";
+    grid-template-columns: 100%;
+    gap: 5px;
+    background-color: var(--blanco);
+    
+}
+
+/*ESTILO PARA EL HEADER*/
+header{
+    grid-area: header;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/*ESTILO PARA LA HAMBURGUESA*/
+#hamburguesa ul{
+	display: none;
+}
+
+#hamburguesa input:checked  ~ ul{
+	display:block;
+}
+
+#hamburguesa input {
+	display: none;
+				  
+}
+
+#hamburguesa label {
+    color: var(--verde);
+    box-sizing: border-box;	
+    display: inline-block;	 
+    width: 30px;
+    height: 30px; 
+    line-height: 30px;
+    font-weight: bold;
+    text-align: center;
+    user-select: none;
+}
+
+#hamburguesa label:hover{
+	cursor: pointer;
+}
+
+#hamburguesa ul{
+    margin-top:0;
+    padding: 0;
+    width: 200px;
+
+}
+
+#hamburguesa ul li {
+    display: block;
+    background: var(--blanco);
+    margin: 0;
+    padding: 5px;
+    list-style: none;
+    border-bottom: 1px solid var(--oro);;
+}
+
+#hamburguesa ul li a{
+    text-decoration: none;
+    color: var(--verde);
+}
+
+#hamburguesa ul li:hover {
+	cursor: pointer;
+}
+
+/*ESTILO PARA LA ZONA DE LOGO*/
+#logo img{
+    width:50px;
+    height:50px;
+}
+
+#logo img:hover{
+    cursor: pointer;
+}
+
+/*ESTILO PARA LA ZONA DE BUSCAR*/
+#lupa input[type=text] {
+  border-radius: 10%;
+  border: 1px solid var(--verde);
+  height: 35px;
+  width: 300px;
+}
+
+#lupa input[type=text]:hover {
+  border: 1px solid var(--oro);
+  cursor:text;
+}
+
+#lupa input[type=submit] {
+    background-image:url("../img/lupa.png");
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size: cover;
+    padding: 3px 5px;
+  
+    border: 1px solid var(--blanco);
+    width: 35px;
+    height: 35px;
+}
+
+/*ESTILO PARA LA ZONA DE NAVEGACION*/
+#nav a{
+    background-color: var(--blanco);
+    color: black;
+    border-left: 2px solid var(--verde);
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+}
+
+#nav a:nth-of-type(1){
+    border: none;
+}
+
+/*ESTILO PARA EL BREADCRUMB*/
+#breadcrumb{
+   grid-area: breadcrumb; 
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+   justify-content: space-between;
+}
+
+#breadcrumb > a{
+    background-color: black;
+    color: white;
+    height: 25px;
+}
+
+.breadcrumb {
+  padding: 10px 16px;
+  list-style: none;
+  background-color: var(--blanco);
+}
+
+.breadcrumb li {
+  display: inline;
+  font-size: 18px;
+}
+
+
+.breadcrumb li+li:before {
+  padding: 5px;
+  color: black;
+  content: "/\00a0";
+}
+
+.breadcrumb li a {
+  color: var(--rojo);
+  text-decoration: none;
+}
+
+.breadcrumb li a:hover {
+  color: var(--oro);
+  text-decoration: underline;
+}
+
+/*ESTILO PARA EL MAIN*/
+main{
+    grid-area: main;
+    background-color: var(--blanco);
+
+    display: flex;
+    flex-direction: column;
+}
+
+/*ESTILO PARA EL FORMULARIO*/
+#formulario{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 50px;
+    height: 400px;
+    background-image:url("../img/fruta.jpg");
+    background-repeat:no-repeat;
+    background-position:center;
+    background-size: cover;
+}
+
+#formulario h1{
+    font-family: "Roboto", sans-serif;
+}
+
+#formulario p{
+   margin-left: 50px;
+    color: #EF0307;
+}
+
+#formulario form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    
+}
+
+#formulario form input[type=text]{
+    height:25px;
+    border: 1px solid var(--verde);
+    border-radius: 10%;
+    margin-left: 5px;
+    
+}
+
+#formulario form input[type=submit]{
+    height:25px;
+    width: 100px;
+    border: 1px solid var(--verde);
+    border-radius: 10%;
+    background-color: var(--oro);
+    margin-left: 5px;
+    
+}
+
+#formulario form input[type=submit]:hover{
+    cursor: pointer;
+    
+}
+
+/*ESTILO PARA EL FIELDSET EN INICIAR SESIÓN*/
+#iniciarSesion{
+    display: flex;
+    flex-direction: column;
+
+    border: none;
+}
+
+#iniciarSesion label,input{
+    margin: 5px;
+    width: 300px;
+}
+
+/*ESTILO PARA LA TABLA*/
+#tabla h1{
+    font-size: 40px;
+    color: var(--verde);
+    font-family: "Roboto", sans-serif;
+}
+
+#tabla table {
+    width:50%; 
+    height:50%;
+    margin: 10px auto;
+    border-collapse: collapse;
+    border-spacing: 2px;
+
+}
+
+.tablecontainer {
+  overflow-x: auto;
+}
+
+#tabla caption{
+    color: var(--verde);
+    font-size: 40px;
+    text-align: center;
+}
+
+#tabla thead {
+    background-color: var(--blanco); 
+    border: 1px solid var(--verde);
+    font-weight: bold;  
+    
+}
+
+#tabla tbody tr{
+    text-align:center;
+    font-weight: normal;
+    background-color: var(--blanco); 
+    border: 1px solid var(--verde);
+}
+
+#tabla tbody tr td{
+    padding: 5px;
+    text-align: center;
+    border: 1px solid var(--verde);
+}
+
+#tabla img{
+    width:50px;
+    height:50px;
+}
+
+/*ESTILO PARA LA NOTICIA*/
+#noticia{
+    /* Número de columnas*/    
+    column-count:4;
+    /* Determina el espacio entre las columnas*/
+    column-gap:30px;
+    column-rule:4px var(--verde) solid; 
+    /* Definimos el ancho de nuestras columnas*/
+    column-width: 100px;
+    text-align: justify;
+    padding: 35px;
+    background-color: var(--blanco);
+}
+
+#noticia h1{
+    column-span:all;
+    font-size: 40px;
+    color: var(--verde);
+    font-family: "Roboto", sans-serif;
+}
+
+#noticia p:nth-of-type(1){
+    column-span:all;
+}
+
+/*ESTILO PARA EL FOOTER*/
+footer{
+    grid-area: footer;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--verde);
+    color: white;
+    padding: 10px;
+}
+
+/*ESTILO PARA LA ZONA LISTADATOS*/
+#listaDatos{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+/*ESTILO PARA LA ZONA DATOS*/
+#datos{
+
+}
+
+/*ESTILO PARA LA ZONA LISTA*/
+#lista{
+    column-count:1;
+    column-fill: balance;
+    
+}
+
+#lista > ul > li{
+    list-style-position: inside;
+    list-style-type: square;
+    margin: 5px;
+    text-align: left;
+    background-color: var(--oro);
+    cursor: pointer;
+}
+
+#lista > ul > li:hover{
+    text-decoration: underline;
+}
+
+#lista > ul > li a {
+  color: var(--blanco);
+  text-decoration: none;
+}
+
+#lista > ul > li:nth-of-type(2):hover{
+    text-decoration: none;
+}
+
+.conocenos li{
+    list-style-position: inside;
+    list-style-type: square;
+    margin-left: 50px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.conocenos li:hover{
+    text-decoration: underline;
+}
+
+/*ESTILO PARA LA ZONA NOMCOOKIES*/
+#nomCookies{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    margin-top: 240px;
+}
+
+#nomCookies form input[type=submit]{
+    background-color: var(--blanco);
+    border: none;
+    color: var(--verde);
+    padding: 5px;
+    text-align: center;
+    text-decoration: none;
+    margin: 10px;
+    cursor: pointer;
+}
+
+#nomCookies p{
+    width: 500px;
+}
+
+#nomCookies img{
+    width:42px;
+    height:42px;
+}
+
+#datos h1{
+    font-family: "Roboto", sans-serif;
+}
+
+/*ESTILO PARA LOS ERRORES*/
+.field-text-error {
+    color: red;
+    margin-bottom: .5em;
+}
+
+/*ESTILO PARA EL SVG*/
+svg{
+    margin-top: 50px;
+}
+
+#ofertaEspecial{
+   background-color: var(--rojo); 
+}
+
+#resultados a{
+    color: black;
+    text-decoration: none;
+}
+
+#resultados a:hover{
+    background-color: var(--oro);
+}

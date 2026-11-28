@@ -1,0 +1,42 @@
+/*ESTILO PARA EL ELEMENTO CON ID LOGOTEXTO*/
+#LogoTexto{
+    display: flex;
+    flex-direction: row;
+    flex-wrap:nowrap;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#LogoTexto p{
+    color: black;
+    font-weight: bold;
+    font-size:20px;
+    width: 50%;
+}
+
+/*ESTILO PARA EL ELEMENTO CON ID DISPLAYHIDETEXTO*/
+#DisplayHideTexto{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+#DisplayHideTexto > ul > li{
+    list-style-position: inside;
+    list-style-type: none;
+    margin: 5px;
+    text-align: left;
+    color: black;
+    font-weight: bold;
+    font-size:30px;
+}
+
+#DisplayHideTexto > ul > li button{
+    border: none;
+    background-color: white;
+    cursor: pointer;
+    margin: 5px;
+    font-size: 30px;
+    color:var(--verde);
+}
